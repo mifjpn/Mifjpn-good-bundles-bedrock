@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "green_bundle_open_front",
+    "metalness_emissive_roughness": "green_bundle_open_front_mer",
+    "normal": "green_bundle_open_front_normal"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "red_bundle",
+    "metalness_emissive_roughness": "red_bundle_mer",
+    "normal": "red_bundle_normal"
+  }
+}

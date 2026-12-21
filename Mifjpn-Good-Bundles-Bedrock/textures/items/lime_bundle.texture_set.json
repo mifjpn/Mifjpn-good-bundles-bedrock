@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "lime_bundle",
+    "metalness_emissive_roughness": "lime_bundle_mer",
+    "normal": "lime_bundle_normal"
+  }
+}

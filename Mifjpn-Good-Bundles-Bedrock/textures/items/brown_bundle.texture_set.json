@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "brown_bundle",
+    "metalness_emissive_roughness": "brown_bundle_mer",
+    "normal": "brown_bundle_normal"
+  }
+}

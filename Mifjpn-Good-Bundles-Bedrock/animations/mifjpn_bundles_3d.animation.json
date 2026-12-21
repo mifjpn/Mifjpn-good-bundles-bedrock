@@ -1,0 +1,55 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mifjpn.bundle.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            1.8,
+            -2.6,
+            -1.5
+          ],
+          "rotation": [
+            12.0,
+            -24.0,
+            -5.0
+          ],
+          "scale": 0.82
+        },
+        "tassel_left": {
+          "rotation": [
+            "4.0 + math.sin(q.life_time * 180.0) * 6.0",
+            "0.0",
+            "14.0 + math.cos(q.life_time * 150.0) * 4.5"
+          ]
+        },
+        "tassel_right": {
+          "rotation": [
+            "-4.0 + math.cos(q.life_time * 175.0) * 6.0",
+            "0.0",
+            "-13.0 - math.sin(q.life_time * 155.0) * 4.5"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.bundle.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            1.2,
+            -1.6
+          ],
+          "rotation": [
+            70.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.74
+        }
+      }
+    }
+  }
+}
