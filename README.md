@@ -8,8 +8,6 @@
 
 Procedural **17-Color Artisanal Oiled-Leather 3D Attachable Bundles & 128x128 Open/Closed PBR Overlay (`Mifjpn-Good-Bundles-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者アセットを使用せず、**全17色（サドルコニャック＋手染めオイルドスエード16色）の統合版ネイティブ 3D Attachable 手持ち巾着ジオメトリ（揺れる真鍮アグレット付き引き紐タッセル）**と、閉じ・開きの全51状態を網羅した 128x128 なめし革立体法線 PBR（`_normal` / `_mer`）を `NumPy` + `Pillow` から自動合成するオーバーレイパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
